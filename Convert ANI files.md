@@ -1,0 +1,23 @@
+## Welcome to the Mousecape wiki!
+
+### This is the beginning of a wiki that tries and give tips to the use of Mousecape and the tools needed to help us all get around the world of mouse cursors on a Mac. Let's begin.
+
+Let's try and get a Windows .ANI file converted to individual PNG or TIFF files with the use of the free multi-operating system application called XnConvert.
+
+>Download XnConvert from https://apps.apple.com/us/app/xnconvert/id436203431?mt=12 
+
+XnView isn't exclusive to MacAppStore as it's a multi-operating system application/program and as such the interface is thereafter.
+This particular tutorial is based off the non-Mac App Store application as I only found out about being there after the fact.
+
+>You can download XnView here too, should you prefer to not use the Mac App Store: [XnConvert via the XnView website](https://www.xnview.com/en/xnconvert/)
+
+
+* Have your Windows .ani file ready and XnConvert ready too. The following images shows what my settings are for the link provided here:
+[Diablo 2 Hand In Shadow Cursor Details (Public Domain)](http://www.rw-designer.com/cursor-detail/47799)
+
+> Watch these following images. First up is the step to accessing the .ani file that you just downloaded from the link above or any other .ani file that you might have downloaded. This is a tutorial made on the notion that the specific file is downloaded.
+
+##### GettingStarted:
+![GettingStarted](https://raw.githubusercontent.com/alexzielenski/Mousecape/Mousecape.wiki/screenshots/wiki-mousecape-ani/GettingStarted.png)
+
+
