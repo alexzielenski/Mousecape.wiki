@@ -39,13 +39,17 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 
 
 
-# Lastly, here's a demonstration of the output settings
+# Here's a demonstration of the output settings
 
 ![Output](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Output.png?raw=true)
-
 
 
 # We're almost done
 * step four  
 Press the Convert button down towards the
 bottom right of XnConvert's window
+
+
+# Lastly, here's a demonstration of the results
+
+![Results](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Results.png?raw=true)
