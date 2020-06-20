@@ -33,7 +33,7 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 
 # This will demonstrate the settings for the actions section
 
-![Actions](https://raw.githubusercontent.com/mui68k/WikiScreens/wiki-mousecape-ani/Actions.png)
+![Actions](https://raw.githubusercontent.com/MUI68K/WikiScreens/wiki-mousecape-ani/Actions.png)
 
 
 
