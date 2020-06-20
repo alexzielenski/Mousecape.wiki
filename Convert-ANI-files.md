@@ -27,19 +27,21 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 # First up is the step to accessing the .ani file that you just downloaded from the link above or any other .ani file that you might have downloaded.
 
 
-![GettingStarted](https://raw.githubusercontent.com/mui68k/WikiScreens/wiki-mousecape-ani/GettingStarted.png)
+![GettingStarted](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/GettingStarted.png?raw=true)
 
 
 
 # This will demonstrate the settings for the actions section
 
-![Actions](https://raw.githubusercontent.com/MUI68K/WikiScreens/wiki-mousecape-ani/Actions.png)
+
+![Actions](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Actions.png?raw=true)
+
 
 
 
 # Lastly, here's a demonstration of the output settings
 
-![Output](https://raw.githubusercontent.com/mui68k/WikiScreens/wiki-mousecape-ani/Output.png)
+![Output](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Output.png?raw=true)
 
 
 
