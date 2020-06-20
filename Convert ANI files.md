@@ -1,6 +1,11 @@
-## Welcome to the Mousecape wiki!
+## Let's try and get a Windows .ANI file converted to something useful on macOS
 
-### This is the beginning of a wiki that tries and give tips to the use of Mousecape and the tools needed to help us all get around the world of mouse cursors on a Mac. Let's begin.
+
+
+
+> There's of course some things I might have skipped below; where to place your files after they've been converted. The default setting is to place all images in the 'source' directory i.e where the ANI file is located. This could make a mess of things so perhaps create a folder for your ANI file to begin with so that everything is contained in one directory.
+
+
 
 Let's try and get a Windows .ANI file converted to individual PNG or TIFF files with the use of the free multi-operating system application called XnConvert.
 
@@ -15,9 +20,30 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 * Have your Windows .ani file ready and XnConvert ready too. The following images shows what my settings are for the link provided here:
 [Diablo 2 Hand In Shadow Cursor Details (Public Domain)](http://www.rw-designer.com/cursor-detail/47799)
 
-> Watch these following images. First up is the step to accessing the .ani file that you just downloaded from the link above or any other .ani file that you might have downloaded. This is a tutorial made on the notion that the specific file is downloaded.
+> Watch these following images.  This is a tutorial made on the notion that the specific file is downloaded.
 
-##### GettingStarted:
+
+
+# First up is the step to accessing the .ani file that you just downloaded from the link above or any other .ani file that you might have downloaded.
+
+
 ![GettingStarted](https://raw.githubusercontent.com/alexzielenski/Mousecape/Mousecape.wiki/screenshots/wiki-mousecape-ani/GettingStarted.png)
 
 
+
+# This will demonstrate the settings for the actions section
+
+![Actions](https://raw.githubusercontent.com/alexzielenski/Mousecape/Mousecape.wiki/screenshots/wiki-mousecape-ani/Actions.png)
+
+
+
+# Lastly, here's a demonstration of the output settings
+
+![Output](https://raw.githubusercontent.com/alexzielenski/Mousecape/Mousecape.wiki/screenshots/wiki-mousecape-ani/Output.png)
+
+
+
+# We're almost done
+* step four  
+Press the Convert button down towards the
+bottom right of XnConvert's window
