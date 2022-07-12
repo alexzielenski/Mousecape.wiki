@@ -34,14 +34,13 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 # This will demonstrate the settings for the actions section
 
 
-![Actions](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Actions.png?raw=true)
-
+![Actions](https://user-images.githubusercontent.com/43207394/178393293-9ec6ee07-d147-4b52-8c13-5da8461ddbb7.png)
 
 
 
 # Here's a demonstration of the output settings
 
-![Output](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Output.png?raw=true)
+![Output](https://user-images.githubusercontent.com/43207394/178393360-c4a404e8-d77c-4d6a-a2b6-80adf9070386.png)
 
 
 # We're almost done
@@ -52,4 +51,5 @@ bottom right of XnConvert's window
 
 # Lastly, here's a demonstration of the results
 
-![Results](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/Results.png?raw=true)
+![Results](https://user-images.githubusercontent.com/43207394/178393405-44f1a202-226d-4d7b-b5fe-92959c4d641f.png)
+
