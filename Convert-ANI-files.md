@@ -27,7 +27,7 @@ This particular tutorial is based off the non-Mac App Store application as I onl
 # First up is the step to accessing the .ani file that you just downloaded from the link above or any other .ani file that you might have downloaded.
 
 
-![GettingStarted](https://github.com/MUI68K/WikiScreens/blob/master/wiki-mousecape-ani/GettingStarted.png?raw=true)
+![GettingStarted](https://user-images.githubusercontent.com/43207394/178393186-58fc9f25-0fa2-4786-8f6c-9da34bd48097.png)
 
 
 
