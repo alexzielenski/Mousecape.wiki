@@ -1,1 +1,1 @@
-my daze
+This project has been likely discontinued and has not received any updates since 2020.
